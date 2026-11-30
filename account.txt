@@ -1,0 +1,4 @@
+Account holder name: Nidhi Rathi
+Account number: 1234567890
+Account type: Savings
+Balance: 32000
